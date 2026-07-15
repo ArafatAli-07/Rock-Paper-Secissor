@@ -1,4 +1,4 @@
-# Stone Paper Scissors Game
+# Rock Paper Scissors Game
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@
 
 ## Introduction
 
-The Stone Paper Scissors Game is a simple browser-based game developed using HTML, CSS, and JavaScript. In this game, the user competes against the computer by selecting one of the three available choices: Stone, Paper, or Scissors.
+The rock Paper Scissors Game is a simple browser-based game developed using HTML, CSS, and JavaScript. In this game, the user competes against the computer by selecting one of the three available choices: rock, Paper, or Scissors.
 
 The computer randomly selects its move, and the winner is determined according to the standard rules of the game. The scoreboard updates automatically after each round, displaying the current scores of both the user and the computer.
 
@@ -39,7 +39,7 @@ The computer randomly selects its move, and the winner is determined according t
 ## Project Structure
 
 ```
-Stone-Paper-Scissors/
+rock-Paper-Scissors/
 │
 ├── LICENSE
 ├── README.md
@@ -50,7 +50,7 @@ Stone-Paper-Scissors/
 ├── game2.html
 ├── game2.css
 ├── game2.js
-├── image_stone.png
+├── image_rock.png
 ├── image_paper.png
 └── image_scissors.png
 ```
@@ -91,7 +91,7 @@ No additional libraries or dependencies are required.
 
 1. Open the game in your browser.
 2. Click on one of the three options:
-   - Stone
+   - Rock
    - Paper
    - Scissors
 3. The computer will randomly select its choice.
@@ -105,9 +105,9 @@ No additional libraries or dependencies are required.
 
 ## Game Rules
 
-- Stone defeats Scissors.
+- rock defeats Scissors.
 - Scissors defeats Paper.
-- Paper defeats Stone.
+- Paper defeats rock.
 - If both players choose the same option, the round is declared a draw.
 
 ---
