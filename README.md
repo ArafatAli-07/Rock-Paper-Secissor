@@ -105,7 +105,7 @@ No additional libraries or dependencies are required.
 
 ## Game Rules
 
-- rock defeats Scissors.
+- Rock defeats Scissors.
 - Scissors defeats Paper.
 - Paper defeats rock.
 - If both players choose the same option, the round is declared a draw.
